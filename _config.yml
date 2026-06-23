@@ -468,28 +468,28 @@ content:
       - layout: left
         title: Current Students
         description: |
-          * **Caitlin Kuhlmann** — CMC'28 –
-          * **Abby Delina Alem** — Pomona'26 –
-          * **Brendan Long** — CMC'29 –
-          * **Xukun Zhu** — UMN PhD BBSEM –
-          * **Leikun Yin** — UMN PhD BBSEM –
+          * **Caitlin Kuhlmann** — CMC'28 
+          * **Abby Delina Alem** — Pomona'26 
+          * **Brendan Long** — CMC'29 
+          * **Xukun Zhu** — UMN PhD BBSEM 
+          * **Leikun Yin** — UMN PhD BBSEM 
       - layout: left
         title: Alumni
         description: |
           
-          * **Jacob Pippel** — CMC'28 –
-          * **Kali Salazar-Perez** — CMC'28 –
-          * **Daanish Hindustani** — UMN CS –
-          * **Emily Anderson** — UMN Physics –
-          * **Eli Schlossberg** — UMN MGIS –
-          * **David Kong** — UMN MS BBSEM –
+          * **Jacob Pippel** — CMC'28 
+          * **Kali Salazar-Perez** — CMC'28 
+          * **Daanish Hindustani** — UMN UGCS 
+          * **Emily Anderson** — UMN UG Physics 
+          * **Eli Schlossberg** — UMN MGIS 
+          * **David Kong** — UMN MS BBSEM 
       - layout: left
         title: Thesis Committees
         description: |
           
-          * **Noelle Soriano** — UMN PhD BBSEM –
-          * **Julia Andreasen** — UMN MGIS PhD SWC –
-          * **Xuechen Li** — UMN PhD BBSEM –
+          * **Noelle Soriano** — UMN PhD BBSEM 
+          * **Julia Andreasen** — UMN MGIS PhD SWC 
+          * **Xuechen Li** — UMN PhD BBSEM 
           
   - title: Professional Service
     layout: list
