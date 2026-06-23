@@ -281,7 +281,7 @@ content:
     content:
 
       - layout: left
-        title: "Fall 2025 - "
+        title: "Fall 2026 - "
         # link: boringcompany.com
         # # link_text: boringcompany.com
         # sub_title: Prof. Bethany Elmann
@@ -289,9 +289,22 @@ content:
         # quote: >
         #   Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*
         description: | # this will include new lines to allow paragraphs
-            SCI 030LB - Integrated Sciences I-B
+            SCI 010L - Codes of Climate 
 
-            Instructor, Claremont McKenna College
+             Lecture and Lab Instructor, Claremont McKenna College
+    
+      - layout: left
+        title: "Fall 2025 - Spring 2026"
+        # link: boringcompany.com
+        # # link_text: boringcompany.com
+        # sub_title: Prof. Bethany Elmann
+        # caption: 2021 Spring
+        # quote: >
+        #   Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*
+        description: | # this will include new lines to allow paragraphs
+              SCI 030LB - Integrated Sciences I - B (Physics I)
+
+              Lecture and Lab Instructor, Claremont McKenna College
 
       - layout: left
         title: "Springs 2024, 2025"
@@ -304,7 +317,7 @@ content:
         description: | # this will include new lines to allow paragraphs
             BBE 4753/5753 - Air Quality and Pollution Control Engineering
 
-            Instructor, University of Minnesoa
+            Instructor, University of Minnesota
 
       - layout: left
         title: "Falls 2023, 2024"
@@ -317,7 +330,7 @@ content:
         description: | # this will include new lines to allow paragraphs
             BBE 2003 - Computer Applications in Bioproducts and Biosystems Engineering
 
-            Instructor, University of Minnesoa
+            Instructor, University of Minnesota
 
       - layout: left
         title: "2023 Spring"
@@ -439,6 +452,45 @@ content:
             
             
 
+  - title: Advising/Mentoring
+    layout: list
+    content:
+
+      - layout: left
+        title: Prospective Students
+        description: |
+          I am actively looking for motivated students with interests in remote sensing, climate science, and environmental computing. Students in the 7Cs are especially encouraged to reach out.
+
+          **What I look for:** curiosity about how ecosystems and climate interact, comfort (or willingness to learn) with data analysis and programming, and enthusiasm for field or satellite-based work.
+
+          **How to apply:** During academic years, student researchers are recruited through research credits. In summer, student researchers participate in 5C's summer research programs. Other paid opportunities may be available when research funds are available. If interested, send an email to [Rui.Cheng@claremontmckenna.edu](mailto:Rui.Cheng@claremontmckenna.edu) with a brief description of your research interests and any relevant experience.
+
+      - layout: left
+        title: Current Students
+        description: |
+          * **Caitlin Kuhlmann** — CMC'28 –
+          * **Abby Delina Alem** — Pomona'26 –
+          * **Brendan Long** — CMC'29 –
+          * **Xukun Zhu** — UMN PhD BBSEM –
+          * **Leikun Yin** — UMN PhD BBSEM –
+      - layout: left
+        title: Alumni
+        description: |
+          
+          * **Jacob Pippel** — CMC'28 –
+          * **Kali Salazar-Perez** — CMC'28 –
+          * **Daanish Hindustani** — UMN CS –
+          * **Emily Anderson** — UMN Physics –
+          * **Eli Schlossberg** — UMN MGIS –
+          * **David Kong** — UMN MS BBSEM –
+      - layout: left
+        title: Thesis Committees
+        description: |
+          
+          * **Noelle Soriano** — UMN PhD BBSEM –
+          * **Julia Andreasen** — UMN MGIS PhD SWC –
+          * **Xuechen Li** — UMN PhD BBSEM –
+          
   - title: Professional Service
     layout: list
     content: 
