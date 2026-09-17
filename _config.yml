@@ -468,16 +468,15 @@ content:
       - layout: left
         title: Current Students
         description: |
-          * **Caitlin Kuhlmann** — CMC'28 
-          * **Abby Delina Alem** — Pomona'26 
           * **Brendan Long** — CMC'29 
           * **Xukun Zhu** — UMN PhD BBSEM 
           * **Leikun Yin** — UMN PhD BBSEM 
       - layout: left
         title: Alumni
         description: |
-          
-          * **Jacob Pippel** — CMC'28 
+          * **Caitlin Kuhlmann** — CMC'28 
+          * **Abby Delina Alem** — Pomona'27
+          * **Jacob Pippel** — CMC'28
           * **Kali Salazar-Perez** — CMC'28 
           * **Daanish Hindustani** — UMN UGCS 
           * **Emily Anderson** — UMN UG Physics 
