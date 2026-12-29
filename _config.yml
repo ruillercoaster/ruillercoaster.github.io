@@ -8,21 +8,23 @@ version: 2
 # Personal info
 name: Rui Cheng
 title: Assistant Professor @ Claremont McKenna College
-email: Rui.Cheng@claremontmckenna.edu
+email: rcheng@cmc.edu
 website: https://ruillercoaster.github.io
+url: https://ruillercoaster.github.io
+description: "Rui Cheng is an assistant professor at Claremont McKenna College studying ecosystem-climate feedbacks with remote sensing and process-based modeling."
 
 # Dark Mode (true/false/never)
 darkmode: false
 
 # Social links
-twitter_username: Rui_Cheng_
+linkedin_username: rui-cheng-036163123
 github_username:  ruillercoaster
 # stackoverflow_username: "00000001"
 # dribbble_username: jekyll
 # facebook_username: jekyll
 # flickr_username: jekyll
 # instagram_username: 
-# linkedin_username: 
+# twitter_username: 
 # xing_username: jekyll
 # pinterest_username: jekyll
 # youtube_username: globalmtb
@@ -128,7 +130,7 @@ content:
 
           **Thesis**: Remotely evaluating the seasonality of gross primary production at high latitudes
       - layout: left
-        title: Ameriflux 
+        title: AmeriFlux 
         caption: 2017 Summer
         sub_title: 
         # quote: >
@@ -201,7 +203,7 @@ content:
         description: | # this will include new lines to allow paragraphs
           * Kunik, L., Raczka, B., Smith, K.R., Bowling, D., Frankenberg, C., Köhler, P., **Cheng, R.**, Goulden, M.L., Jung, M., & Lin, J.C. (2023), Satellite-based solar-induced fluorescence tracks seasonal and elevational patterns of photosynthesis in California’s Sierra Nevada mountains. <em>Environmental Research Letters</em>. [https://doi.org/10.1088/1748-9326/ad07b4](https://iopscience.iop.org/article/10.1088/1748-9326/ad07b4)
           
-          * **Cheng, R.**, Köhler, P., & Frankenberg, C. (2022), Impacts of Topography and Radiation on Temporal Upscaling of Instantaneous Solar-Induced Chlorophyll Fluorescence, <em>Agricultural and Forest Meteorology</em>. [https://doi.org/10.1016/j.agrformet.2022.109197](./papers/AFM2022.pdf)
+          * **Cheng, R.**, Köhler, P., & Frankenberg, C. (2022), Impact of radiation variations on temporal upscaling of instantaneous Solar-Induced Chlorophyll Fluorescence, <em>Agricultural and Forest Meteorology</em>. [https://doi.org/10.1016/j.agrformet.2022.109197](./papers/AFM2022.pdf)
           
       - layout: left
         title: "SENSING: Photosynthetic Phenology in an Evergreen Needleleaf Forest"
@@ -217,13 +219,19 @@ content:
         caption: |+
           Multi-scale studies on the seasonality of SIF, hyperspectral reflectance, canopy color, and GPP from tropics to the Arctic.
           
-          These papers feature a canopy-level telescope, PhotoSpec (a.k.a. BEYONCE).
+          Several of these papers feature a canopy-level telescope, PhotoSpec (a.k.a. BEYONCE).
         description: | # this will include new lines to allow paragraphs
+          * Uscanga, A., West, E.H., Sansom, W.C., Forester, J.D., Bernstein, E.H., Cortopassi, C.L., **Cheng, R.**, Dyrbye-Wright, I., Buell, Z.W., & Zecchin, G.E. (2026), A methodological approach to monitor urban nature across time and space. <em>Cities and the Environment</em>, 19(3), 9. [https://doi.org/10.15365/1932-7048.1432](https://digitalcommons.lmu.edu/cate/vol19/iss3/9/)
+
+          * Harmon, C.S., Huemmrich, K.F., Wynne, R.H., Thomas, V.A., & **Cheng, R.** (2026), Hyperspectral indices and global fluorescence: how PACE vegetation indices correlate with terrestrial photosynthesis. <em>Frontiers in Remote Sensing</em>, 7, 1819365. [https://doi.org/10.3389/frsen.2026.1819365](https://doi.org/10.3389/frsen.2026.1819365)
+
+          * Kunik, L., Bowling, D.R., Raczka, B.M., Hicke, J.A., Frankenberg, C., **Cheng, R.**, Slaton, M.R., & Lin, J.C. (2026), Characterizing effects of tree mortality from wildfire and bark beetles using satellite observations of solar-induced chlorophyll fluorescence. <em>Remote Sensing of Environment</em>, 344, 115550. [https://doi.org/10.1016/j.rse.2026.115550](https://doi.org/10.1016/j.rse.2026.115550)
+
           * Pierrat, Z.A., Magney, T.S., **Cheng, R.**,  Maguire A., Wong C., Nehemy M., Rao M.P., Nelson S.E., Williams A.F., Grosvenor J.A.H., Smith K.R., Reblin J.S., Stutz J., Richardson A., Logan B.A., Bowling D.R., (2024) The biological basis for using optical signals to track evergreen needleleaf photosynthesis. <em>BioScience</em>, biad116, [https://doi.org/10.1093/biosci/biad116](https://doi.org/10.1093/biosci/biad116)
 
           * **Cheng, R.**, Magney, T.S., Dutta, D., Bowling, D.R., Logan, B.A., Burns, S.P., Blanken, P.D., Grossmann, K., Lopez, S., Richardson, A.D. and Stutz, J., (2020). Decomposing reflectance spectra to track gross primary production in a subalpine evergreen forest. <em>Biogeosciences</em>, 17(18), pp.4523-4544. [https://doi.org/10.5194/bg-17-4523-2020](https://doi.org/10.5194/bg-17-4523-2020)
 
-          * Magney, T.S., Bowling, D.R., Logan, B.A., Grossmann, K., Stutz, J., Blanken, P.D., Burns, S.P., **Cheng, R.**, Garcia, M.A., Kӧhler, P. and Lopez, S., (2019). Mechanistic evidence for tracking the seasonality of photosynthesis with solar-induced fluorescence. <em>Proceedings of the National Academy of Sciences</em>, 116(24), pp.11640-11645. [https://doi.org/10.1073/pnas.1900278116](https://doi.org/10.1073/pnas.1900278116)
+          * Magney, T.S., Bowling, D.R., Logan, B.A., Grossmann, K., Stutz, J., Blanken, P.D., Burns, S.P., **Cheng, R.**, Garcia, M.A., Köhler, P. and Lopez, S., (2019). Mechanistic evidence for tracking the seasonality of photosynthesis with solar-induced fluorescence. <em>Proceedings of the National Academy of Sciences</em>, 116(24), pp.11640-11645. [https://doi.org/10.1073/pnas.1900278116](https://doi.org/10.1073/pnas.1900278116)
 
           * Seyednasrollah, B., Bowling, D.R., **Cheng, R.**, Logan, B.A., Magney, T.S., Frankenberg, C., Yang, J.C., Young, A.M., Hufkens, K., Arain, M.A. and Black, T.A., (2020). Seasonal variation in the canopy color of temperate evergreen conifer forests. <em>New Phytologist</em>. [https://doi.org/10.1111/nph.17046](https://doi.org/10.1111/nph.17046)
    
@@ -243,7 +251,7 @@ content:
         description: | # this will include new lines to allow paragraphs
           * **Cheng, R.**, Novak, L., & Schneider, T., 2021. Predicting the interannual variability of California’s total annual precipitation. <em>Geophysical Research Letters</em>, 48, e2020GL091465. [https://doi.org/10.1029/2020GL091465](https://doi.org/10.1029/2020GL091465)
 
-          * Huang, J., ... **Cheng, R.**, ... Fisher. J.B., (2025), Remotely sensed high‐resolution soil moisture and evapotranspiration: Bridging the gap between science and society. <em>Water Resources Research</em>. [ https://doi.org/10.1029/2024WR037929]( https://doi.org/10.1029/2024WR037929)
+          * Huang, J., ... **Cheng, R.**, ... Fisher, J.B. (2025), Remotely sensed high‐resolution soil moisture and evapotranspiration: Bridging the gap between science and society. <em>Water Resources Research</em>. [https://doi.org/10.1029/2024WR037929](https://doi.org/10.1029/2024WR037929)
 
       - layout: left
         title: Droughts and Floods in Ethnographic Reports
@@ -281,7 +289,13 @@ content:
     content:
 
       - layout: left
-        title: "Fall 2026 - "
+        title: "Spring 2027"
+        description: | # this will include new lines to allow paragraphs
+            SCI 030LB - Integrated Sciences I (Physics I)
+
+            Lecture and Lab Instructor, Claremont McKenna College
+      - layout: left
+        title: "Fall 2026"
         # link: boringcompany.com
         # # link_text: boringcompany.com
         # sub_title: Prof. Bethany Elmann
@@ -302,7 +316,7 @@ content:
         # quote: >
         #   Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*
         description: | # this will include new lines to allow paragraphs
-              SCI 030LB - Integrated Sciences I - B (Physics I)
+              SCI 030LB - Integrated Sciences I (Physics I)
 
               Lecture and Lab Instructor, Claremont McKenna College
 
@@ -382,7 +396,7 @@ content:
         description: | # this will include new lines to allow paragraphs
             GE 157c: Remote Sensing for Environmental and Geological Applications
 
-            TA for Prof. Bethany Elmann, Caltech
+            TA for Prof. Bethany Ehlmann, Caltech
 
             
       - layout: left
@@ -463,7 +477,7 @@ content:
 
           **What I look for:** curiosity about how ecosystems and climate interact, comfort (or willingness to learn) with data analysis and programming, and enthusiasm for field or satellite-based work.
 
-          **How to apply:** During academic years, student researchers are recruited through research credits. In summer, student researchers participate in 5C's summer research programs. Other paid opportunities may be available when research funds are available. If interested, send an email to [Rui.Cheng@claremontmckenna.edu](mailto:Rui.Cheng@claremontmckenna.edu) with a brief description of your research interests and any relevant experience.
+          **How to apply:** During academic years, student researchers are recruited through research credits. In summer, student researchers participate in 5C's summer research programs. Other paid opportunities may be available when research funds are available. If interested, send an email to [rcheng@cmc.edu](mailto:rcheng@cmc.edu) with a brief description of your research interests and any relevant experience.
 
       - layout: left
         title: Current Students
@@ -503,7 +517,7 @@ content:
           # quote: >
           #   Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*
         description: | # this will include new lines to allow paragraphs
-              Environmental Research Letters; Remote Sensing of Environment; Agricultural and Forest Meteorology; Biogeosciences; ISPRS Journal of Photogrammetry and Remote Sensing; Proceedings of the National Academy of Sciences (PNAS) Nexus; Environmental Research Communications; European Journal of Remote Sensing; Geocarto International; Science of the Total Environment; Remote Sensing Applications: Society and Environment;
+              Environmental Research Letters; Remote Sensing of Environment; Agricultural and Forest Meteorology; Biogeosciences; ISPRS Journal of Photogrammetry and Remote Sensing; Proceedings of the National Academy of Sciences (PNAS) Nexus; Environmental Research Communications; European Journal of Remote Sensing; Geocarto International; Science of the Total Environment; Remote Sensing Applications: Society and Environment
       
       - layout: left
         title: "Guest Editor"
@@ -531,11 +545,12 @@ content:
       - layout: left
         title: "Leadership"
         description: |
-              Ameriflux Year of Remote Sensing Organizing Committee, *present*
 
               NEON Advisory Groups (Foliar Sampling), *present*
 
-              AGU Biogeoscience DEI Committee & Graduate Travel Fund Committee, *present* 
+              AGU Biogeosciences DEI Committee & Graduate Travel Fund Committee, *present* 
+
+              AmeriFlux Year of Remote Sensing Organizing Committee, *2022-2024*
 
               Caltech Resident Associate, *2019-2022*
       - layout: left
@@ -560,7 +575,7 @@ content:
   - title: On Media
     layout: text
     content: | # this will include new lines to allow paragraphs
-      - **<em> June 17, 2024 </em> I helped designing and guest lectured <em> the MIT 1.104 Sensing and Intellgent Systems</em>. The student projects were showcased and awarded for their innovation.**
+      - **<em> June 17, 2024 </em> I helped design and guest lectured in <em> the MIT 1.104 Sensing and Intelligent Systems</em>. The student projects were showcased and awarded for their innovation.**
       <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7208470675060068352" height="200" width="504" frameborder="0" allow="fullscreen" title="Embedded post"></iframe>
       <br/>
 
@@ -576,7 +591,7 @@ content:
       - Swimming
       - Yoga
       - Jogging 
-      - Look at this cool image I took along the Dalton Highway in Brooks  Range, Alaska.
+      - Look at this cool image I took along the Dalton Highway in Brooks Range, Alaska.
 
       ![Alaska](./images/alaska.JPG "Dalton Highway"){: width="50%"}
 
